@@ -1,0 +1,29 @@
+[project]
+name = "know-edit"
+version = "0.1.1"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hichem Ammar Khodja", email = "hichem.ammarkhodja@orange.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "hydra-core>=1.3.2",
+    "ke-utils",
+    "lm-tools",
+    "matplotlib>=3.9.2",
+    "verb-tools",
+    "wikidata-tools",
+    "easyedit>=0.2.11",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+ke-utils = { workspace = true }
+lm-tools = { workspace = true }
+wikidata-tools = { workspace = true }
+verb-tools = { workspace = true }
+easyedit = { path = "../../easyedit" }

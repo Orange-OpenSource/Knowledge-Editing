@@ -1,0 +1,110 @@
+[project]
+name = "easyedit"
+version = "0.2.11"
+description = "[ACL 2024] An Easy-to-use Knowledge Editing Framework for LLMs."
+readme = "README.md"
+authors = [
+    { name = "Hichem Ammar Khodja", email = "hichem5696@gmail.com" }
+]
+requires-python = ">=3.9.7"
+dependencies = [
+    "datasets>=1.18.3",
+    "einops>=0.4.0",
+    "gpustat>=1.1",
+    "hydra-core>=1.1.1",
+    "higher>=0.2.1",
+    "importlib-metadata>=6.3.0",
+    "matplotlib>=3.5.1",
+    "nltk>=3.6.5",
+    "numpy>=1.22.1",
+    "omegaconf>=2.1.1",
+    "pandas>=1.4.0",
+    "PyYAML>=6.0",
+    "scikit-learn>=1.0.2",
+    "scipy>=1.7.3",
+    "sentence-transformers>=3.2.1",
+    "tqdm>=4.62.3",
+    "transformers>=4.44.2",
+    "openai>=0.27.9",
+    "peft>=0.7.1",
+    "timm>=0.9.7",
+    "iopath>=0.1.10",
+    "opencv-python>=4.8.0.76",
+    "fairscale>=0.4.13",
+    "tokenizers>=0.21.0",
+    "zhipuai>=2.1.5.20250106",
+    "sentencepiece>=0.2.0",
+]
+
+[tool.uv]
+default-groups = ["cu118"]
+conflicts = [
+    [
+        {group = "cpu"},
+        {group = "cu118"},
+        {group = "cu121"},
+        {group = "cu124"},
+    ],
+]
+
+
+[dependency-groups]
+cpu = [
+    "torch>=2.0.0",
+    "torchvision>=0.20.1"
+]
+cu118 = [
+    "torch>=2.0.0",
+    "torchvision>=0.20.1"
+]
+cu121 = [
+    "torch>=2.0.0",
+    "torchvision>=0.20.1"
+]
+cu124 = [
+    "torch>=2.0.0",
+    "torchvision>=0.20.1"
+]
+
+
+[tool.uv.sources]
+torch = [
+  { index = "torch-cpu", group = "cpu"},
+  { index = "torch-cu118", group = "cu118"},
+  { index = "torch-cu121", group = "cu121"},
+  { index = "torch-cu124", group = "cu124"},
+]
+torchvision = [
+  { index = "torch-cpu", group = "cpu"},
+  { index = "torch-cu118", group = "cu118"},
+  { index = "torch-cu121", group = "cu121"},
+  { index = "torch-cu124", group = "cu124"},
+]
+
+[[tool.uv.index]]
+name = "torch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "torch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[[tool.uv.index]]
+name = "torch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[[tool.uv.index]]
+name = "torch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+# include = ['hparams', 'src']
+exclude = ['figs', 'tutorial-notebooks', 'examples', 'demo', 'tutorial.pdf']

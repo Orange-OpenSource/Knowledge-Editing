@@ -1,0 +1,18 @@
+[project]
+name = "nonfunct-edit-eval"
+version = "0.1.1"
+description = "Experimentation: Evaluation of knowledge editing algorithm on non-functional relations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "know-edit",
+    "know-measure",
+    "rouge-score>=0.1.2",
+]
+
+[tool.uv.sources]
+know-edit = { workspace = true }
+know-measure = { workspace = true }
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"

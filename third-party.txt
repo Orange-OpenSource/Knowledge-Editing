@@ -1,0 +1,227 @@
+               Info               
+┏━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ Item            ┃ Value        ┃
+┡━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ program         │ licensecheck │
+│ version         │ 2025.1.0     │
+│ license         │ MIT LICENSE  │
+│ project_license │ MIT LICENSE  │
+└─────────────────┴──────────────┘
+                                                                                                             
+                    List Of Packages that are legally pip-installable to be used in our project                                              
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Compatible ┃ Package                       ┃ License(s)                                                   ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ ✔          │ ACCELERATE                    │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ AIOHAPPYEYEBALLS              │ PYTHON SOFTWARE FOUNDATION LICENSE                           │
+│ ✔          │ AIOHTTP                       │ APACHE-2.0;; MIT                                             │
+│ ✔          │ AIOSIGNAL                     │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ ANNOTATED-TYPES               │ MIT LICENSE                                                  │
+│ ✔          │ ANTLR4-PYTHON3-RUNTIME        │ BSD                                                          │
+│ ✔          │ ANYIO                         │ MIT                                                          │
+│ ✔          │ APPNOPE                       │ BSD LICENSE                                                  │
+│ ✔          │ ASTTOKENS                     │ APACHE 2.0                                                   │
+│ ✔          │ ASYNC-TIMEOUT                 │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ ATTRS                         │ MIT LICENSE                                                  │
+│ ✔          │ BACKOFF                       │ MIT LICENSE                                                  │
+│ ✔          │ BACKPORTS-FUNCTOOLS-LRU-CACHE │ MIT LICENSE                                                  │
+│ ✔          │ BERT-SCORE                    │ MIT LICENSE                                                  │
+│ ✔          │ BITSANDBYTES                  │ MIT                                                          │
+│ ✔          │ BLESSED                       │ MIT                                                          │
+│ ✔          │ BLINKER                       │ MIT LICENSE                                                  │
+│ ✔          │ CACHETOOLS                    │ MIT LICENSE                                                  │
+│ ✔          │ CERTIFI                       │ MOZILLA PUBLIC LICENSE 2.0 _MPL 2.0_                         │
+│ ✔          │ CFFI                          │ MIT LICENSE                                                  │
+│ ✔          │ CFGRAPH                       │ APACHE 2.0                                                   │
+│ ✔          │ CHARDET                       │ GNU LESSER GENERAL PUBLIC LICENSE V2;; LATER _LGPLV2__       │
+│ ✔          │ CHARSET-NORMALIZER            │ MIT LICENSE                                                  │
+│ ✔          │ CLICK                         │ BSD-3-CLAUSE                                                 │
+│ ✔          │ COLORAMA                      │ BSD LICENSE                                                  │
+│ ✔          │ COMM                          │ BSD LICENSE                                                  │
+│ ✔          │ CONTEXTLIB2                   │ APACHE SOFTWARE LICENSE;; PYTHON SOFTWARE FOUNDATION LICENSE │
+│ ✔          │ CONTOURPY                     │ BSD LICENSE                                                  │
+│ ✔          │ CYCLER                        │ BSD LICENSE                                                  │
+│ ✔          │ CYTHON                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ DATACLASSES                   │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ DATASETS                      │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ DEBUGPY                       │ MIT LICENSE                                                  │
+│ ✔          │ DECORATOR                     │ BSD LICENSE                                                  │
+│ ✔          │ DEFUSEDXML                    │ PYTHON SOFTWARE FOUNDATION LICENSE                           │
+│ ✔          │ DILL                          │ BSD LICENSE                                                  │
+│ ✔          │ DISKCACHE                     │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ DISTRO                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ DNSPYTHON                     │ ISC LICENSE _ISCL_                                           │
+│ ✔          │ DUCKDB                        │ MIT LICENSE                                                  │
+│ ✔          │ EASYEDIT                      │ MIT license                                                  │
+│ ✔          │ EINOPS                        │ MIT LICENSE                                                  │
+│ ✔          │ EXCEPTIONGROUP                │ MIT LICENSE                                                  │
+│ ✔          │ EXECUTING                     │ MIT LICENSE                                                  │
+│ ✔          │ FAIRSCALE                     │ BSD LICENSE                                                  │
+│ ✔          │ FILELOCK                      │ THE UNLICENSE _UNLICENSE_                                    │
+│ ✔          │ FLASK                         │ BSD-3-CLAUSE                                                 │
+│ ✔          │ FLASK-CORS                    │ MIT license                                                  │
+│ ✔          │ FONTTOOLS                     │ MIT                                                          │
+│ ✔          │ FROZENDICT                    │ GNU LESSER GENERAL PUBLIC LICENSE V3 _LGPLV3_                │
+│ ✔          │ FROZENLIST                    │ APACHE-2.0                                                   │
+│ ✔          │ FSSPEC                        │ BSD LICENSE                                                  │
+│ ✔          │ GPUSTAT                       │ MIT LICENSE                                                  │
+│ ✔          │ H11                           │ MIT LICENSE                                                  │
+│ ✔          │ HF-XET                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ HIGHER                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ HTTPCORE                      │ BSD-3-CLAUSE                                                 │
+│ ✔          │ HTTPLIB2                      │ MIT LICENSE                                                  │
+│ ✔          │ HTTPX                         │ BSD LICENSE                                                  │
+│ ✔          │ HUGGINGFACE-HUB               │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ HYDRA-CORE                    │ MIT LICENSE                                                  │
+│ ✔          │ IDNA                          │ BSD LICENSE                                                  │
+│ ✔          │ IMPORTLIB-METADATA            │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ IMPORTLIB-RESOURCES           │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ INDEXED-BZIP2                 │ APACHE SOFTWARE LICENSE;; MIT LICENSE                        │
+│ ✔          │ INICONFIG                     │ MIT                                                          │
+│ ✔          │ INTERNETARCHIVE               │ GNU AFFERO GENERAL PUBLIC LICENSE V3                         │
+│ ✔          │ IOPATH                        │ MIT LICENSED_ AS FOUND IN THE LICENSE FILE                   │
+│ ✔          │ IPYKERNEL                     │ BSD-3-CLAUSE                                                 │
+│ ✔          │ IPYTHON                       │ BSD-3-CLAUSE                                                 │
+│ ✔          │ IPYTHON-PYGMENTS-LEXERS       │ BSD LICENSE                                                  │
+│ ✔          │ ISODATE                       │ BSD LICENSE                                                  │
+│ ✔          │ ITSDANGEROUS                  │ BSD LICENSE                                                  │
+│ ✔          │ JEDI                          │ MIT LICENSE                                                  │
+│ ✔          │ JINJA2                        │ BSD LICENSE                                                  │
+│ ✔          │ JINXED                        │ MOZILLA PUBLIC LICENSE 2.0 _MPL 2.0_                         │
+│ ✔          │ JITER                         │ MIT LICENSE                                                  │
+│ ✔          │ JOBLIB                        │ BSD LICENSE                                                  │
+│ ✔          │ JSONASOBJ                     │ CC0 1.0 UNIVERSAL _CC0 1.0_ PUBLIC DOMAIN DEDICATION         │
+│ ✔          │ JSONLINES                     │ BSD LICENSE                                                  │
+│ ✔          │ JSONPATCH                     │ BSD LICENSE                                                  │
+│ ✔          │ JSONPOINTER                   │ BSD LICENSE                                                  │
+│ ✔          │ JUPYTER-CLIENT                │ BSD LICENSE                                                  │
+│ ✔          │ JUPYTER-CORE                  │ BSD-3-CLAUSE                                                 │
+│ ✔          │ KIWISOLVER                    │ BSD LICENSE                                                  │
+│ ✔          │ LINE-PROFILER                 │ BSD LICENSE                                                  │
+│ ✔          │ LINKIFY-IT-PY                 │ MIT LICENSE                                                  │
+│ ✔          │ MARKDOWN-IT-PY                │ MIT LICENSE                                                  │
+│ ✔          │ MARKUPSAFE                    │ BSD LICENSE                                                  │
+│ ✔          │ MATPLOTLIB                    │ PYTHON SOFTWARE FOUNDATION LICENSE                           │
+│ ✔          │ MATPLOTLIB-INLINE             │ BSD-3-Clause license                                         │
+│ ✔          │ MDIT-PY-PLUGINS               │ MIT LICENSE                                                  │
+│ ✔          │ MDURL                         │ MIT LICENSE                                                  │
+│ ✔          │ MLCONJUG3                     │ MIT LICENSE                                                  │
+│ ✔          │ MPMATH                        │ BSD LICENSE                                                  │
+│ ✔          │ MULTI-CHOICES-PARSER          │ GPL-2.0 license                                              │
+│ ✔          │ MULTIDICT                     │ APACHE LICENSE 2.0                                           │
+│ ✔          │ MULTIPROCESS                  │ BSD LICENSE                                                  │
+│ ✔          │ MWOAUTH                       │ MIT LICENSE                                                  │
+│ ✔          │ NEST-ASYNCIO                  │ BSD LICENSE                                                  │
+│ ✔          │ NETWORKX                      │ BSD LICENSE                                                  │
+│ ✔          │ NLTK                          │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ NMSLIB                        │ Apache-2.0 license                                           │
+│ ✔          │ NUMPY                         │ BSD LICENSE                                                  │
+│ ✔          │ NVIDIA-CUBLAS-CU12            │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUDA-CUPTI-CU12        │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUDA-NVRTC-CU12        │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUDA-RUNTIME-CU12      │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUDNN-CU12             │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUFFT-CU12             │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CURAND-CU12            │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUSOLVER-CU12          │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUSPARSE-CU12          │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-CUSPARSELT-CU12        │ NVIDIA PROPRIETARY SOFTWARE (Validated in Publication #2231)│
+│ ✔          │ NVIDIA-ML-PY                  │ BSD LICENSE                                                  │
+│ ✔          │ NVIDIA-NCCL-CU12              │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-NVJITLINK-CU12         │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ NVIDIA-NVTX-CU12              │ OTHER_PROPRIETARY LICENSE (Validated in Publication #2231)  │
+│ ✔          │ OAUTHLIB                      │ BSD-3-CLAUSE                                                 │
+│ ✔          │ OMEGACONF                     │ BSD LICENSE                                                  │
+│ ✔          │ OPENAI                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ OPENCV-PYTHON                 │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ PACKAGING                     │ APACHE SOFTWARE LICENSE;; BSD LICENSE                        │
+│ ✔          │ PANDAS                        │ BSD LICENSE                                                  │
+│ ✔          │ PARSO                         │ MIT LICENSE                                                  │
+│ ✔          │ PEFT                          │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ PEXPECT                       │ ISC LICENSE _ISCL_                                           │
+│ ✔          │ PILLOW                        │ MIT-CMU                                                      │
+│ ✔          │ PLANTUML                      │ BSD LICENSE                                                  │
+│ ✔          │ PLATFORMDIRS                  │ MIT LICENSE                                                  │
+│ ✔          │ PLUGGY                        │ MIT LICENSE                                                  │
+│ ✔          │ PORTALOCKER                   │ BSD-3-CLAUSE                                                 │
+│ ✔          │ PROGRESSBAR2                  │ BSD LICENSE                                                  │
+│ ✔          │ PROMPT-TOOLKIT                │ BSD LICENSE                                                  │
+│ ✔          │ PROPCACHE                     │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ PROTOBUF                      │ 3-CLAUSE BSD LICENSE                                         │
+│ ✔          │ PSUTIL                        │ BSD-3-CLAUSE                                                 │
+│ ✔          │ PTYPROCESS                    │ ISC LICENSE _ISCL_                                           │
+│ ✔          │ PURE-EVAL                     │ MIT LICENSE                                                  │
+│ ✔          │ PYARROW                       │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ PYARROW-HOTFIX                │ APACHE LICENSE_ VERSION 2.0                                  │
+│ ✔          │ PYBIND11                      │ BSD-3-CLAUSE                                                 │
+│ ✔          │ PYDANTIC                      │ MIT                                                          │
+│ ✔          │ PYDANTIC-CORE                 │ MIT                                                          │
+│ ✔          │ PYGMENTS                      │ BSD LICENSE                                                  │
+│ ✔          │ PYJSG                         │ CC0 1.0 UNIVERSAL _CC0 1.0_ PUBLIC DOMAIN DEDICATION         │
+│ ✔          │ PYJWT                         │ MIT LICENSE                                                  │
+│ ✔          │ PYMONGO                       │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ PYPARSING                     │ MIT                                                          │
+│ ✔          │ PYSHEX                        │ CC0 1.0 UNIVERSAL _CC0 1.0_ PUBLIC DOMAIN DEDICATION         │
+│ ✔          │ PYSHEXC                       │ MIT LICENSE                                                  │
+│ ✔          │ PYTEST                        │ MIT                                                          │
+│ ✔          │ PYTHON-DATEUTIL               │ APACHE SOFTWARE LICENSE;; BSD LICENSE                        │
+│ ✔          │ PYTHON-UTILS                  │ BSD LICENSE                                                  │
+│ ✔          │ PYTHON-XZ                     │ MIT                                                          │
+│ ✔          │ PYTZ                          │ MIT LICENSE                                                  │
+│ ✔          │ PYWIN32                       │ PYTHON SOFTWARE FOUNDATION LICENSE                           │
+│ ✔          │ PYYAML                        │ MIT LICENSE                                                  │
+│ ✔          │ PYZMQ                         │ BSD LICENSE                                                  │
+│ ✔          │ RDFLIB                        │ BSD LICENSE                                                  │
+│ ✔          │ RDFLIB-JSONLD                 │ BSD LICENSE                                                  │
+│ ✔          │ RDFLIB-SHIM                   │ CC0 1.0 UNIVERSAL _CC0 1.0_ PUBLIC DOMAIN DEDICATION         │
+│ ✔          │ REGEX                         │ APACHE-2.0;; CNRI-PYTHON                                     │
+│ ✔          │ REQUESTS                      │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ REQUESTS-OAUTHLIB             │ BSD LICENSE                                                  │
+│ ✔          │ RICH                          │ MIT LICENSE                                                  │
+│ ✔          │ SAFETENSORS                   │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ SCHEMA                        │ MIT LICENSE                                                  │
+│ ✔          │ SCIKIT-LEARN                  │ BSD-3-CLAUSE                                                 │
+│ ✔          │ SCIPY                         │ BSD LICENSE                                                  │
+│ ✔          │ SENTENCE-TRANSFORMERS         │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ SENTENCEPIECE                 │ Apache-2.0 license                                           │
+│ ✔          │ SETUPTOOLS                    │ MIT LICENSE                                                  │
+│ ✔          │ SHELLINGHAM                   │ ISC LICENSE _ISCL_                                           │
+│ ✔          │ SHEXER                        │ Apache-2.0 license                                           │
+│ ✔          │ SHEXJSG                       │ CC0 1.0 UNIVERSAL _CC0 1.0_ PUBLIC DOMAIN DEDICATION         │
+│ ✔          │ SIMPLEJSON                    │ ACADEMIC FREE LICENSE _AFL_;; MIT LICENSE                    │
+│ ✔          │ SIX                           │ MIT LICENSE                                                  │
+│ ✔          │ SNIFFIO                       │ APACHE SOFTWARE LICENSE;; MIT LICENSE                        │
+│ ✔          │ SORTEDCONTAINERS              │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ SPARQLSLURPER                 │ CC0 1.0 UNIVERSAL                                            │
+│ ✔          │ SPARQLWRAPPER                 │ W3C LICENSE                                                  │
+│ ✔          │ STACK-DATA                    │ MIT LICENSE                                                  │
+│ ✔          │ SYMPY                         │ BSD LICENSE                                                  │
+│ ✔          │ TEXTUAL                       │ MIT LICENSE                                                  │
+│ ✔          │ THREADPOOLCTL                 │ BSD LICENSE                                                  │
+│ ✔          │ TIMM                          │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ TOKENIZERS                    │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ TOMLI                         │ MIT LICENSE                                                  │
+│ ✔          │ TOMLKIT                       │ MIT LICENSE                                                  │
+│ ✔          │ TORCH                         │ BSD LICENSE                                                  │
+│ ✔          │ TORCHVISION                   │ BSD                                                          │
+│ ✔          │ TORNADO                       │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ TQDM                          │ MIT LICENSE;; MOZILLA PUBLIC LICENSE 2.0 _MPL 2.0_           │
+│ ✔          │ TRAITLETS                     │ BSD LICENSE                                                  │
+│ ✔          │ TRANSFORMERS                  │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ TRITON                        │ MIT LICENSE                                                  │
+│ ✔          │ TYPER-SLIM                    │ MIT LICENSE                                                  │
+│ ✔          │ TYPING                        │ PYTHON SOFTWARE FOUNDATION LICENSE                           │
+│ ✔          │ TYPING-EXTENSIONS             │ PSF-2.0                                                      │
+│ ✔          │ TYPING-INSPECTION             │ MIT                                                          │
+│ ✔          │ TZDATA                        │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ UC-MICRO-PY                   │ MIT LICENSE                                                  │
+│ ✔          │ URLLIB3                       │ MIT LICENSE                                                  │
+│ ✔          │ WCWIDTH                       │ MIT LICENSE                                                  │
+│ ✔          │ WERKZEUG                      │ BSD LICENSE                                                  │
+│ ✔          │ WIKIDATAINTEGRATOR            │ MIT                                                          │
+│ ✔          │ WLIGHTER                      │ APACHE2.0                                                    │
+│ ✔          │ XXHASH                        │ BSD LICENSE                                                  │
+│ ✔          │ YARL                          │ APACHE SOFTWARE LICENSE                                      │
+│ ✔          │ ZHIPUAI                       │ MIT License                                                  │
+│ ✔          │ ZIPP                          │ MIT                                                          │
+└────────────┴───────────────────────────────┴──────────────────────────────────────────────────────────────┘

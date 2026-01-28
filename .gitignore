@@ -1,0 +1,17 @@
+.venv
+dist
+**/.pytest_cache
+**/__pycache__
+experiments/temporality-context-paper/pararel
+data
+experiments/temporality-context-paper/**/*.pkl
+experiments/temporality-context-paper/included.pkl
+experiments/knowledge-measure-paper/**/*.pkl
+.vscode/launch.json
+*.pdf
+logs
+requirements.txt
+*.pkl
+experiments/nonfunct-edit-eval/**/*.pkl
+know-edit-models
+know-edit-measures
